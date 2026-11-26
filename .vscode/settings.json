@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "QuanLi/BTT9"
+    ],
+    "java.project.outputPath": "QuanLi/bin",
+    "java.project.referencedLibraries": [
+        "QuanLi/lib/**/*.jar"
+    ]
+}
