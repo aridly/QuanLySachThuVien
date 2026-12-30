@@ -1,0 +1,49 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Bai 1 - Lop va doi tuong",
+            "request": "launch",
+            "mainClass": "Test",
+            "cwd": "${workspaceFolder}/Bai1",
+            "console": "integratedTerminal",
+            "vmArgs": "-Dfile.encoding=UTF-8",
+            "classPaths": [
+                "${workspaceFolder}/Bai1/bin"
+            ],
+            "preLaunchTask": "Bien dich Bai 1"
+        },
+        {
+            "type": "java",
+            "name": "Bai 2 - Ke thua va da hinh",
+            "request": "launch",
+            "mainClass": "Test",
+            "cwd": "${workspaceFolder}/Bai2",
+            "console": "integratedTerminal",
+            "vmArgs": "-Dfile.encoding=UTF-8",
+            "classPaths": [
+                "${workspaceFolder}/Bai2/bin"
+            ],
+            "preLaunchTask": "Bien dich Bai 2"
+        },
+        {
+            "type": "java",
+            "name": "Bai 3 - Danh sach va ngoai le",
+            "request": "launch",
+            "mainClass": "Bai3.Test",
+            "cwd": "${workspaceFolder}/Bai3",
+            "console": "integratedTerminal",
+            "vmArgs": "-Dfile.encoding=UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "Bai 4 - Quan ly sach va doc ghi file",
+            "request": "launch",
+            "mainClass": "Bai4.Test",
+            "cwd": "${workspaceFolder}/Bai4",
+            "console": "integratedTerminal",
+            "vmArgs": "-Dfile.encoding=UTF-8"
+        }
+    ]
+}

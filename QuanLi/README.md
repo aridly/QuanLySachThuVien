@@ -1,18 +1,17 @@
-## Getting Started
+# Quản lý sách thư viện
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Các thư mục `BTT3-4-5`, `BTT6`, `BTT7-8`, `BTT9`, `BTT10` và `BTT11` lưu bài thực hành theo tuần. Mỗi tuần có thể có lớp trùng tên, vì vậy hãy biên dịch riêng từng thư mục.
 
-## Folder Structure
+[Bốn bài tập cuối kỳ](../BaiTapCuoiKyHDT/) nằm bên cạnh `QuanLi`. Để chạy bài tập cuối kỳ trong VS Code, mở `QuanLySachThuVien` hoặc `BaiTapCuoiKyHDT` và chọn bài trong **Run and Debug**.
 
-The workspace contains two folders by default, where:
+## Chạy lại bài tuần 11
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Từ thư mục `QuanLi`, chạy các lệnh sau.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+```powershell
+Set-Location .\BTT11
+javac -encoding UTF-8 *.java
+java Test
+```
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Bài tuần 11 có menu quản lý sách, thống kê và đọc ghi file. [Bài tập cuối kỳ số 4](../BaiTapCuoiKyHDT/Bai4/Test.java) có thêm tiêu đề, tác giả và năm xuất bản nên dùng file dữ liệu riêng.

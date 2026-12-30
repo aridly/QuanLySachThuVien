@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        "Bai1/src",
+        "."
+    ],
+    "java.project.outputPath": "bin"
+}

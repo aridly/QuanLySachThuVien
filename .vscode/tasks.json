@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Bien dich Bai 1",
+            "type": "process",
+            "command": "javac",
+            "args": ["-encoding", "UTF-8", "-d", "bin", "src/Sach.java", "src/Test.java"],
+            "options": {
+                "cwd": "${workspaceFolder}/BaiTapCuoiKyHDT/Bai1"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Bien dich Bai 2",
+            "type": "process",
+            "command": "javac",
+            "args": ["-encoding", "UTF-8", "-d", "bin", "src/ITinhTien.java", "src/Sach.java", "src/SachGiaoKhoa.java", "src/SachThamKhao.java", "src/DSSach.java", "src/Test.java"],
+            "options": {
+                "cwd": "${workspaceFolder}/BaiTapCuoiKyHDT/Bai2"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
